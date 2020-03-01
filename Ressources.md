@@ -43,7 +43,7 @@ API guide : https://developers.google.com/calendar/overview
 ## Testing API
 
 * Espresso : https://developer.android.com/training/testing/espresso
- - UI Test
+   - UI Test
 * Robolectitrc : http://robolectric.org/
- - Framework that speed up unit test on Android
+  - Framework that speed up unit test on Android
 
