@@ -15,3 +15,14 @@ Link :[https://developer.android.com/jetpack/docs/guide](https://developer.andro
    - ![Dependency injection](https://en.wikipedia.org/wiki/Dependency_injection) whit ![_Dagger 2_](https://dagger.dev/)
    - ![Service locator](https://en.wikipedia.org/wiki/Service_locator_pattern)
 * Repository -> modules that handle data operation, it a mediator between different data sources. It important because he abstract the data sources
+    - We need to cache the data to avoid to fetch data each time
+* `Room`-> a object-mapping library that ensure that data are persistent, it allows to observe changes to the db's data
+
+# Best practices
+* Avoid designating your app's entry points—such as activities, services, and broadcast receivers—as sources of data.
+* Create well-defined boundaries of responsibility between various modules of your app.
+* Expose as little as possible from each module.
+* Consider how to make each module testable in isolation.
+* Focus on the unique core of your app so it stands out from other apps.
+* Persist as much relevant and fresh data as possible.
+* Assign one data source to be the single source of truth.
