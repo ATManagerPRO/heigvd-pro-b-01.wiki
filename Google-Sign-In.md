@@ -10,8 +10,9 @@ We can retrieve
 * Id => This as identifier
 * Photo
 
-## Authenticate with a backend server
+## [Authenticate with a backend server] (https://developers.google.com/identity/sign-in/android/backend-auth)
 
 1. User sign in
 2. Send user's ID token to the server with HTTPS
 3. On the server, verify the integrity of the token => establish a session or create a new account
+    1. Check the integrity of the ID Token
