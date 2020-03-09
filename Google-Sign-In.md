@@ -1,4 +1,4 @@
-# [WIP]Google Sign-In
+# Google Sign-In
 
 API : [https://developers.google.com/android/reference/com/google/android/gms/auth/api/signin/GoogleSignInAccount](https://developers.google.com/android/reference/com/google/android/gms/auth/api/signin/GoogleSignInAccount)
 
@@ -10,7 +10,7 @@ We can retrieve
 * Id => This as identifier
 * Photo
 
-## [Authenticate with a backend server] (https://developers.google.com/identity/sign-in/android/backend-auth)
+## [Authenticate with a backend server](https://developers.google.com/identity/sign-in/android/backend-auth)
 
 1. User sign in
 2. Send user's ID token to the server with HTTPS
