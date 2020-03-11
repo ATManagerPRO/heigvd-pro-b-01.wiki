@@ -11,3 +11,5 @@
 * XML : Lower case with hyphens `my_class.xml`
 * Java : Camel case `myClass.java`
 * Branch name : `fb_feature`
+* All string are not "hard-coded" but in `res/values/string.xml`
+
