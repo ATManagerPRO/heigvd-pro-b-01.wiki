@@ -11,5 +11,6 @@
 * XML : Lower case with hyphens `my_class.xml`
 * Java : Camel case `myClass.java`
 * Branch name : `fb_feature`
-* All string are not "hard-coded" but in `res/values/string.xml`
+* All strings are not "hard-coded" but in `res/values/string.xml`
+* Color are stocked in `res/values/colors.xml`, the color is mapped with a name, reference this name when you use it
 
